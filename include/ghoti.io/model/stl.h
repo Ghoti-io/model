@@ -255,9 +255,8 @@ GMDL_API void gmdl_stl_free(GMDL_Stl * stl);
 /**
  * @brief Write a model as STL.
  *
- * Binary by default. ASCII when @p options has `write_ascii` set, or when
- * @p options is NULL's default (binary). Pass a non-NULL options pointer to
- * select ASCII.
+ * Writes ASCII when @p options has `write_ascii` set, and binary otherwise,
+ * including when @p options is NULL.
  *
  * @param stl The model.
  * @param options Caps and readings, or NULL for defaults (binary write).

@@ -1,9 +1,8 @@
 # OBJ and MTL
 
-**Status:** Specification of what this library accepts and produces, with
-the intended behaviour stated where the implementation departs from it.
-Departures are listed in section 11 with reproductions; each is a test to
-write and then a fix to make.
+**Status:** Specification of what this library accepts and produces. No
+known behaviour departs from it (section 11). What the library does not do
+is in section 13.
 
 Wavefront OBJ has no normative specification. The references are Wavefront's
 own 1990s documentation as preserved at
